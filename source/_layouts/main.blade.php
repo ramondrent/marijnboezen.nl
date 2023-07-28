@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="canonical" href="{{ $page->getUrl() }}">
+    <meta name="description" content="{{ $page->description }}">
+    <title>{{ $page->title }} - {{ $page->page }}</title>
+    <link rel="stylesheet" type="text/css" media="screen" href="/assets/fonts/Afrah-Regular.css" />
+    <link rel="stylesheet" href="{{ mix('css/main.css', 'assets/build') }}">
+    <script defer src="{{ mix('js/main.js', 'assets/build') }}"></script>
+</head>
+<body class="bg-creme text-textGray relative">
+    <nav class="flex flex-col max-w-7xl mx-auto items-center justify-between px-6 py-24">
+        <a href="/">
+            <h1 class="text-4xl md:text-5xl font-cormorant uppercase">Marijn Boezen</h1>
+        </a>
+        
+        <div class="flex space-x-8 md:space-x-24 text-md font-roxborough uppercase py-12">
+            <a href="/services" class="hover:underline">
+                Services
+            </a>
+            <a href="/about" class="hover:underline">
+                About
+            </a>
+            <a href="/contact" class="hover:underline">
+                Contact
+            </a>
+        </div>
+    </nav>
+    
+    @yield('body')
+    
+    <footer class="mx-auto py-16 bg-lightCreme">
+        <div class="flex justify-center text-center">
+            <div>
+                <h6 class="font-cormorant uppercase text-xl">Let's Connect</h6>
+                <p class="font-roxborough mt-2">marijnboezen@gmail.com</p>
+                <a class="font-roxborough" href="https://instagram.com/marijnboezen" target="_blank">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="{{ mix('js/main.js', 'assets/build') }}"></script>
+</body>
+</html>

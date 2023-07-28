@@ -1,0 +1,50 @@
+---
+page: 'Home'
+---
+
+@extends('_layouts.home')
+
+@section('body')
+<section class="bg-lightCreme py-24">
+    <h2 class="text-center text-2xl mb-12 font-cormorant uppercase" data-aos="fade-up">Services</h2>
+    <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 md:gap-0 md:flex-row items-top space-y-12 sm:space-y-0">
+        <div class="mx-12" data-aos="fade-up" data-aos-delay="100">
+            <h6 class="font-bold text-lg text-center font-roxborough font-thin">Social media marketing</h6>
+            <p class="mt-8 text-justify">Als social media marketeer met een passie voor yoga en zingeving begrijp ik de unieke behoeften van holistische ondernemers die zich richten op wellbeing. Door middel van consistente branding, community-building en het benutten van relevante trends, help ik ondernemers om hun impact te vergroten en een positieve invloed uit te oefenen op het leven van mensen. Met mijn expertise en strategische benadering kan ik je helpen jouw online aanwezigheid en merk te laten groeien.</p>
+        </div>
+        <div class="mx-12" data-aos="fade-up" data-aos-delay="150">
+            <h6 class="font-bold text-lg text-center font-roxborough font-thin">Content creation</h6>
+            <p class="mt-8 text-justify">Door middel van content creatie kan ik helpen met het creëren van boeiende en waardevolle inhoud die de aandacht van de doelgroep trekt. Content creatie is belangrijk, omdat het je in staat stelt om je boodschap effectief over te brengen, je merkbekendheid te vergroten, verkeer te genereren, je merk zichtbaarder te maken en om waardevolle relaties op te bouwen met je publiek. Het is een essentieel onderdeel van een effectieve digitale marketingstrategie.</p>
+        </div>
+        <div class="mx-12" data-aos="fade-up" data-aos-delay="200">
+            <h6 class="font-bold text-lg text-center font-roxborough font-thin">Authentic branding</h6>
+            <p class="mt-8 text-justify">Ik help holistische ondernemers een sterke en consistente merkidentiteit op te bouwen. Door middel van doelgerichte strategieën en creatieve aanpakken kan ik ondernemers helpen om zich te onderscheiden en een blijvende indruk achter te laten bij hun doelgroep. Branding vormt de essentie van wat jouw bedrijf vertegenwoordigt en hoe het wordt waargenomen door zowel bestaande klanten als potentiële klanten.</p>
+        </div>
+    </div>
+</section>
+
+<section class="mx-auto py-24">
+    <div class="text-center max-w-4xl mx-auto">
+        <h3 class="text-2xl mb-8 font-cormorant uppercase" data-aos="fade-up">About</h3>
+        <p class="mb-3 mx-8" data-aos="fade-up" data-aos-delay="100">Met een diepe passie voor social media marketing en een sterke affiniteit voor ondernemers die zich richten op zingeving en wellbeing help ik graag om een diepe en betekenisvolle connectie te creëren met hun doelgroep.</p>
+        <div style="height: 60px; width:1px; background-color: black; margin: 40px auto;" data-aos="fade-up" data-aos-delay="150"></div>
+        <a href="/about" class="underline" data-aos="fade-up" data-aos-delay="200">Read more</a>
+    </div>
+    
+    <div class="my-20 max-w-7xl mx-auto">
+        <div class="col-span-1"></div>
+        <div class="col-span-4 border-t border-gray-900 mx-8"></div>
+    </div>
+
+    <div class="text-center max-w-4xl mx-auto">
+        <h3 class="text-2xl mb-8 font-cormorant uppercase" data-aos="fade-up">Lovely words from clients</h3>
+        <p class="mb-3 mx-8" data-aos="fade-up">'Werken met Marijn was geweldig. Als social media marketeer help ik yoga studio’s en yoga leraren met een social media strategie, zodat zij hun online bedrijfsdoelstellingen kunnen behalen. Als social media marketeer help ik yoga studio’s en yoga leraren met een social media strategie, zodat zij hun online bedrijfsdoelstellingen kunnen behalen.'</p>
+        <p class="pt-2" data-aos="fade-up">- Kas Shen Binti</p>
+    </div>
+</section>
+
+<div class="mb-24 max-w-7xl mx-auto">
+    <div class="col-span-1"></div>
+    <div class="col-span-4 border-t border-gray-900 mx-8"></div>
+</div>
+@endsection
