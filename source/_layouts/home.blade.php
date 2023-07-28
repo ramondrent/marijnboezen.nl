@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="canonical" href="{{ $page->getUrl() }}">
     <meta name="description" content="{{ $page->description }}">
-    <title>{{ $page->title }}</title>
-    <link rel="stylesheet" type="text/css" media="screen" href="/assets/fonts/Afrah-Regular.css" />
+    <title>{{ $page->title }}  - {{ $page->page }}</title>
+    <link rel="preload" type="font/format" href="/assets/fonts/Afrah-Regular.css" as="font" crossorigin />
     <link rel="stylesheet" href="{{ mix('css/main.css', 'assets/build') }}">
 </head>
 <body class="bg-creme text-textGray relative">
