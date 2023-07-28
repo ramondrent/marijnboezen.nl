@@ -6,7 +6,6 @@
     <link rel="canonical" href="{{ $page->getUrl() }}">
     <meta name="description" content="{{ $page->description }}">
     <title>{{ $page->title }} - {{ $page->page }}</title>
-    <link rel="stylesheet" type="text/css" media="screen" href="/assets/fonts/Afrah-Regular.css" />
     <link rel="stylesheet" href="{{ mix('css/main.css', 'assets/build') }}">
     <script defer src="{{ mix('js/main.js', 'assets/build') }}"></script>
 </head>

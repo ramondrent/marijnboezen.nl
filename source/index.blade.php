@@ -38,8 +38,8 @@ page: 'Home'
 
     <div class="text-center max-w-4xl mx-auto">
         <h3 class="text-2xl mb-8 font-cormorant uppercase" data-aos="fade-up">Lovely words from clients</h3>
-        <p class="mb-3 mx-8" data-aos="fade-up">'Werken met Marijn was geweldig. Als social media marketeer help ik yoga studio’s en yoga leraren met een social media strategie, zodat zij hun online bedrijfsdoelstellingen kunnen behalen. Als social media marketeer help ik yoga studio’s en yoga leraren met een social media strategie, zodat zij hun online bedrijfsdoelstellingen kunnen behalen.'</p>
-        <p class="pt-2" data-aos="fade-up">- Kas Shen Binti</p>
+        <p class="mb-3 mx-8" data-aos="fade-up" data-aos-delay="100">'Werken met Marijn was geweldig. Als social media marketeer help ik yoga studio’s en yoga leraren met een social media strategie, zodat zij hun online bedrijfsdoelstellingen kunnen behalen. Als social media marketeer help ik yoga studio’s en yoga leraren met een social media strategie, zodat zij hun online bedrijfsdoelstellingen kunnen behalen.'</p>
+        <p class="pt-2" data-aos="fade-up" data-aos-delay="200">- Kas Shen Binti</p>
     </div>
 </section>
 

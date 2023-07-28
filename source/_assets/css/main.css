@@ -5,6 +5,12 @@
 @import 'tailwindcss/utilities';
 
 @font-face {
+	font-family: "Afrah";
+	src: url("../../fonts/Afrah-Regular.woff") format("woff");
+    font-display: swap
+}
+
+@font-face {
 	font-family: "Cormorant";
 	src: url("../../fonts/cormorantsc-light.woff2") format("woff2");
     font-display: swap
