@@ -8,6 +8,10 @@
     <title>{{ $page->title }} - {{ $page->page }}</title>
     <link rel="stylesheet" href="{{ mix('css/main.css', 'assets/build') }}">
     <script defer src="{{ mix('js/main.js', 'assets/build') }}"></script>
+
+    @if ($page->production == true)
+        <script src="https://cdn.usefathom.com/script.js" data-site="JRDARFHX" defer></script>
+    @endif
 </head>
 <body class="bg-creme text-textGray relative">
     <nav class="flex flex-col max-w-7xl mx-auto items-center justify-between px-6 py-24">
@@ -30,16 +34,17 @@
     
     @yield('body')
     
-    <footer class="mx-auto py-16 bg-lightCreme">
+    <footer class="mx-auto py-12 bg-lightCreme">
         <div class="flex justify-center text-center">
             <div>
                 <h6 class="font-cormorant uppercase text-xl">Let's Connect</h6>
-                <p class="font-roxborough mt-2">marijnboezen@gmail.com</p>
-                <a class="font-roxborough" href="https://instagram.com/marijnboezen" target="_blank">Instagram</a>
+                <p class="font-roxborough mt-2 text-xs">marijnboezen@gmail.com</p>
+                <a class="font-roxborough text-xs" href="https://instagram.com/marijnboezen" target="_blank">Instagram</a>
+                <p class="font-roxborough mt-6 text-xs">© Marijn Boezen, 2023</p>
             </div>
         </div>
     </footer>
-
+    
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="{{ mix('js/main.js', 'assets/build') }}"></script>
 </body>

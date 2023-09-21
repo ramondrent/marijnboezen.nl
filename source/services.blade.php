@@ -60,17 +60,17 @@ page: 'Services'
     <div class="mx-auto w-full text-center mt-16" data-aos="fade-up">
         <p class="text-sm text-[#939293] mb-6">*Alle prijzen zijn exclusief de opstartkosten en 21% BTW</p>
         <a href="/contact" class="bg-gray-800 hover:bg-gray-900 text-white py-1 px-4 font-cormorant">
-            Plan een gesprek in
+            Let's connect
         </a>
     </div>
 </section>
 <section class="mx-auto py-24">
     <div class="text-center max-w-4xl mx-auto pb-8">
         <h3 class="text-2xl mb-12 font-cormorant uppercase" data-aos="fade-up">Werkwijze</h3>
-        <p class="mb-3 mx-8" data-aos="fade-up" data-aos-delay="100">Je plant een online kennismakingsgesprek via de website in. Na dit gesprek ontvang je een persoonlijke mail met een offerte waarin ik uitleg hoe ik je kan helpen. Na akkoord plannen we een datum in om de strategie te bespreken. Hierna begin ik met het opstellen van het strategieplan en de opstart. Ik start met het maken van een contentplanning, waarna er shoots ingepland kunnen worden. Je kunt de contentplanning online bekijken en eventuele opmerkingen toevoegen.</p>
-        <p class="mb-3 mx-8 mb-8" data-aos="fade-up" data-aos-delay="150">Wat jij aanlevert, is een brandbook/huisstijl (indien die aanwezig is) en een ondertekende samenwerkingsovereenkomst. Gedurende de samenwerking zorg jij voor de nodige informatie die ik nodig heb om de content te creëren. De opstart die bestaat uit onder andere de strategie meeting, een uitgewerkt online stragieplan en een social profile check kost eenmaling €100.</p>
+        <p class="mb-3 mx-8" data-aos="fade-up" data-aos-delay="100">Via de website stuur je mij een bericht waarin je kort vertelt waarmee ik je kan helpen. Hierna plannen we een kennismakingsgesprek in, waarin we dieper ingaan op hoe ik je online kan helpen groeien. Na ons gesprek start ik met het opstellen van het strategieplan. Bij akkoord plannen we een online afspraak in om de strategie te bespreken. Vervolgens ga ik aan de slag met het opstellen van een contentplanning, waarna er shoots ingepland kunnen worden. Je hebt de mogelijkheid om de contentplanning online te bekijken en eventuele opmerkingen toe te voegen.</p>
+        <p class="mb-3 mx-8 mb-8" data-aos="fade-up" data-aos-delay="150">Wat jij aanlevert, is een brandbook/huisstijl (indien die aanwezig is). Gedurende de samenwerking zorg jij voor de nodige informatie die ik nodig heb om de content te creëren. De opstart die bestaat uit onder andere het kennismakingsgesprek, het ontwikkelen van de social media strategie, de strategie meeting, het maken van de contentplanning en een social profile check kost eenmaling €100.</p>
         <a href="/contact" class="bg-gray-800 hover:bg-gray-900 text-white py-1 px-4 font-cormorant" data-aos="fade-up" data-aos-delay="200">
-            Plan een gesprek in
+            Neem contact op
         </a>
     </div>
     

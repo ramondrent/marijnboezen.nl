@@ -5,8 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="canonical" href="{{ $page->getUrl() }}">
     <meta name="description" content="{{ $page->description }}">
-    <title>{{ $page->title }}  - {{ $page->page }}</title>
+    <title>{{ $page->title }} - {{ $page->page }}</title>
     <link rel="stylesheet" href="{{ mix('css/main.css', 'assets/build') }}">
+    <script defer src="{{ mix('js/main.js', 'assets/build') }}"></script>
+
+    @if ($page->production == true)
+        <script src="https://cdn.usefathom.com/script.js" data-site="JRDARFHX" defer></script>
+    @endif
 </head>
 <body class="bg-creme text-textGray relative">
     <div class="relative overflow-hidden bg-auto bg-no-repeat bg-cover bg-center" style="background-image: url('/assets/img/services-hero.jpeg')" data-aos="fade-in" data-aos-duration="500">
@@ -28,19 +33,20 @@
             </div>
         </nav>
         
-        <div class="w-full h-[710px] overflow-hidden content-center">
+        <div class="w-full h-[600px] overflow-hidden content-center">
             <h1 class="text-center text-white font-cormorant text-4xl mt-24" data-aos="fade-up" data-aos-delay="100">'Branding with a holistic approach'</h1>
         </div>
     </div>  
     
     @yield('body')
     
-    <footer class="mx-auto py-16 bg-lightCreme">
+    <footer class="mx-auto py-12 bg-lightCreme">
         <div class="flex justify-center text-center">
             <div>
                 <h6 class="font-cormorant uppercase text-xl">Let's Connect</h6>
-                <p class="font-roxborough mt-2">marijnboezen@gmail.com</p>
-                <a class="font-roxborough" href="https://instagram.com/marijnboezen" target="_blank">Instagram</a>
+                <p class="font-roxborough mt-2 text-xs">marijnboezen@gmail.com</p>
+                <a class="font-roxborough text-xs" href="https://instagram.com/marijnboezen" target="_blank">Instagram</a>
+                <p class="font-roxborough mt-6 text-xs">© Marijn Boezen, 2023</p>
             </div>
         </div>
     </footer>

@@ -10,7 +10,7 @@ page: 'Contact'
     
     <div class="text-center mx-4">
         <h3 class="text-2xl mb-4 font-cormorant uppercase" data-aos="fade-up" data-aos-delay="50">Let's work together</h3>
-        <p class="mb-3" data-aos="fade-up" data-aos-delay="100">Neem contact met mij op om een online afspraak in te plannen of voor verdere vragen.</p>
+        <p class="mb-3" data-aos="fade-up" data-aos-delay="100">Neem contact met mij op om een afspraak in te plannen of voor verdere vragen.</p>
         
         <form name="contact" method="post" action="/success" data-netlify="true" data-netlify-honeypot="bot-field" class="space-y-4 max-w-xl mx-auto mt-16" data-aos="fade-up" data-aos-delay="200">
             <input type="hidden" name="form-name" value="contact" />
