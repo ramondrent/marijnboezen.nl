@@ -14,7 +14,7 @@
     @endif
 </head>
 <body class="bg-creme text-textGray relative">
-    <div class="relative overflow-hidden bg-auto bg-no-repeat bg-cover bg-center" style="background-image: url('/assets/img/services.jpg')" data-aos="fade-in" data-aos-duration="500">
+    <div class="relative overflow-hidden bg-auto bg-no-repeat bg-cover bg-center" style="background-image: url('/assets/img/services.jpg')" data-aos="zoom-out" data-aos-easing="ease-out-cubic" data-aos-duration="1000">
         <nav class="flex flex-col max-w-7xl mx-auto items-center justify-between px-6 py-4 relative text-white">
             
             <div class="flex space-x-8 md:space-x-24 text-md font-roxborough uppercase py-6">
@@ -31,8 +31,8 @@
         </nav>
         
         <div class="w-full h-screen overflow-hidden content-center mx-auto">
-            <h1 class="text-6xl md:text-[130px] text-[#e4e3e1] font-afrah font-thin tracking-widest text-center uppercase pt-64" data-aos="fade-up" data-aos-delay="100">Marijn Boezen</h1>
-            <h1 class="text-center text-[#e4e3e1] uppercase text-2xl mt-12 max-w-4xl font-thin mx-auto" data-aos="fade-up" data-aos-delay="250">Specialized in minimalistic authentic content creation & branding for holistic entrepreneurs</h1>
+            <h1 class="text-6xl md:text-[130px] text-[#e4e3e1] font-afrah font-thin tracking-widest text-center uppercase pt-64" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">Marijn Boezen</h1>
+            <h1 class="text-center text-[#e4e3e1] uppercase text-2xl mt-12 max-w-4xl font-thin mx-auto" data-aos="fade-up" data-aos-delay="250" data-aos-duration="1000">Specialized in minimalistic authentic content creation & branding for holistic entrepreneurs</h1>
         </div>
     </div>
     

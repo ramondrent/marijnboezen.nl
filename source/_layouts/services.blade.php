@@ -14,7 +14,7 @@
     @endif
 </head>
 <body class="bg-creme text-textGray relative">
-    <div class="relative overflow-hidden bg-auto bg-no-repeat bg-cover bg-center" style="background-image: url('/assets/img/services-hero.jpeg')" data-aos="fade-in" data-aos-duration="500">
+    <div class="relative overflow-hidden bg-auto bg-no-repeat bg-cover bg-center" style="background-image: url('/assets/img/services-hero.jpeg')" data-aos="zoom-out" data-aos-easing="ease-out-cubic" data-aos-duration="1000">
         <nav class="flex flex-col max-w-7xl mx-auto items-center justify-between px-6 py-24 relative text-white">
             <a href="/">
                 <h1 class="text-4xl md:text-5xl font-cormorant uppercase">Marijn Boezen</h1>
@@ -34,7 +34,7 @@
         </nav>
         
         <div class="w-full h-[600px] overflow-hidden content-center">
-            <h1 class="text-center text-white font-cormorant text-4xl mt-24" data-aos="fade-up" data-aos-delay="100">'Branding with a holistic approach'</h1>
+            <h1 class="text-center text-white font-cormorant text-4xl mt-24" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">'Branding with a holistic approach'</h1>
         </div>
     </div>  
     
