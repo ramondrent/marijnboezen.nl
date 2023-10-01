@@ -22,7 +22,7 @@
     @endif
 </head>
 <body class="bg-creme text-textGray relative">
-    <div class="relative overflow-hidden bg-auto bg-no-repeat bg-cover bg-center" style="background-image: url('/assets/img/services-hero.jpeg')" data-aos="zoom-out" data-aos-easing="ease-out-cubic" data-aos-duration="1000">
+    <div class="relative overflow-hidden bg-auto bg-no-repeat bg-cover bg-center" style="background-image: url('https://res.cloudinary.com/drentmedia/image/upload/f_auto,q_auto/xlxxhh1bqjp54ldx9lnr')" data-aos="zoom-out" data-aos-easing="ease-out-cubic" data-aos-duration="1000">
         <nav class="flex flex-col max-w-7xl mx-auto items-center justify-between px-6 py-24 relative text-white">
             <a href="/">
                 <h1 class="text-4xl md:text-5xl font-cormorant uppercase">Marijn Boezen</h1>

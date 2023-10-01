@@ -36,7 +36,7 @@
     </script>
 </head>
 <body class="bg-creme text-textGray relative">
-    <div class="relative overflow-hidden bg-auto bg-no-repeat bg-cover bg-center" style="background-image: url('/assets/img/services.jpg')" data-aos="zoom-out" data-aos-easing="ease-out-cubic" data-aos-duration="1000">
+    <div class="relative overflow-hidden bg-auto bg-no-repeat bg-cover bg-center" style="background-image: url('https://res.cloudinary.com/drentmedia/image/upload/f_auto,q_auto/xenypzz4zm8wssh3hibe')" data-aos="zoom-out" data-aos-easing="ease-out-cubic" data-aos-duration="1000">
         <nav class="flex flex-col max-w-7xl mx-auto items-center justify-between px-6 py-4 relative text-white">
             
             <div class="flex space-x-8 md:space-x-24 text-md font-roxborough uppercase py-6">
