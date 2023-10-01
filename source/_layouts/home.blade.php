@@ -63,10 +63,10 @@
     <footer class="mx-auto py-12 bg-lightCreme">
         <div class="flex justify-center text-center">
             <div>
-                <h6 class="font-cormorant uppercase text-xl">Let's Connect</h6>
+                <h5 class="font-cormorant uppercase text-xl">Let's Connect</h5>
                 <p class="font-roxborough mt-2 text-xs">marijnboezen@gmail.com</p>
                 <a class="font-roxborough text-xs" href="https://instagram.com/marijnboezen" target="_blank">Instagram</a>
-                <p class="font-roxborough mt-6 text-xs">© Marijn Boezen, 2023</p>
+                <h6 class="font-roxborough mt-6 text-xs">© Marijn Boezen, 2023</h6>
             </div>
         </div>
     </footer>
