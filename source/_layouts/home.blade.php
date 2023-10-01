@@ -3,15 +3,29 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="canonical" href="{{ $page->getUrl() }}">
-    <meta name="description" content="{{ $page->description }}">
-    <title>{{ $page->title }} - {{ $page->page }}</title>
+    <link rel="canonical" href="https://marijnboezen.nl/" />
+    <meta name="description" content="Gespecialiseerd in minimalistische authentieke content creatie & branding voor holistische ondernemers.">
+    <title>{{ $page->title }} - Social Media Marketeer uit Amsterdam</title>
     <link rel="stylesheet" href="{{ mix('css/main.css', 'assets/build') }}">
     <script defer src="{{ mix('js/main.js', 'assets/build') }}"></script>
 
     @if ($page->production == true)
         <script src="https://cdn.usefathom.com/script.js" data-site="JRDARFHX" defer></script>
     @endif
+
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org/",
+          "@type": "WebSite",
+          "name": "Marijn Boezen",
+          "url": "https://marijnboezen.nl/",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "{search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        }
+    </script>
 </head>
 <body class="bg-creme text-textGray relative">
     <div class="relative overflow-hidden bg-auto bg-no-repeat bg-cover bg-center" style="background-image: url('/assets/img/services.jpg')" data-aos="zoom-out" data-aos-easing="ease-out-cubic" data-aos-duration="1000">
@@ -32,7 +46,7 @@
         
         <div class="w-full h-screen overflow-hidden content-center mx-auto">
             <h1 class="text-6xl md:text-[130px] text-[#e4e3e1] font-afrah font-thin tracking-widest text-center uppercase pt-64" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">Marijn Boezen</h1>
-            <h1 class="text-center text-[#e4e3e1] uppercase text-2xl mt-12 max-w-4xl font-thin mx-auto" data-aos="fade-up" data-aos-delay="250" data-aos-duration="1000">Specialized in minimalistic authentic content creation & branding for holistic entrepreneurs</h1>
+            <h2 class="text-center text-[#e4e3e1] uppercase text-2xl mt-12 max-w-4xl font-thin mx-auto" data-aos="fade-up" data-aos-delay="250" data-aos-duration="1000">Specialized in minimalistic authentic content creation & branding for holistic entrepreneurs</h2>
         </div>
     </div>
     
