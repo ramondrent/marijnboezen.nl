@@ -8,30 +8,30 @@
     <title>{{ $page->title }} - Social Media Marketeer uit Amsterdam</title>
     <link rel="stylesheet" href="{{ mix('css/main.css', 'assets/build') }}">
     <script defer src="{{ mix('js/main.js', 'assets/build') }}"></script>
-
+    
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
     <link rel="manifest" href="/assets/site.webmanifest">
-    <link rel="mask-icon" href="/assets/safari-pinned-tab.svg" color="#404040">
+    <link rel="mask-icon" href="/assets/safari-pinned-tab.svg">
     <meta name="msapplication-TileColor" content="#404040">
     <meta name="theme-color" content="#ffffff">
-
+    
     @if ($page->production == true)
-        <script src="https://cdn.usefathom.com/script.js" data-site="JRDARFHX" defer></script>
+    <script src="https://cdn.usefathom.com/script.js" data-site="JRDARFHX" defer></script>
     @endif
-
+    
     <script type="application/ld+json">
         {
-          "@context": "https://schema.org/",
-          "@type": "WebSite",
-          "name": "Marijn Boezen",
-          "url": "https://marijnboezen.nl/",
-          "potentialAction": {
-            "@type": "SearchAction",
-            "target": "{search_term_string}",
-            "query-input": "required name=search_term_string"
-          }
+            "@context": "https://schema.org/",
+            "@type": "WebSite",
+            "name": "Marijn Boezen",
+            "url": "https://marijnboezen.nl/",
+            "potentialAction": {
+                "@type": "SearchAction",
+                "target": "{search_term_string}",
+                "query-input": "required name=search_term_string"
+            }
         }
     </script>
 </head>
@@ -63,10 +63,10 @@
     <footer class="mx-auto py-12 bg-lightCreme">
         <div class="flex justify-center text-center">
             <div>
-                <h5 class="font-cormorant uppercase text-xl">Let's Connect</h5>
+                <p class="font-cormorant uppercase text-xl">Let's Connect</p>
                 <p class="font-roxborough mt-2 text-xs">marijnboezen@gmail.com</p>
                 <a class="font-roxborough text-xs" href="https://instagram.com/marijnboezen" target="_blank">Instagram</a>
-                <h6 class="font-roxborough mt-6 text-xs">© Marijn Boezen, 2023</h6>
+                <p class="font-roxborough mt-6 text-xs">© Marijn Boezen, 2023</p>
             </div>
         </div>
     </footer>
