@@ -9,15 +9,15 @@ page: 'Home'
     <h2 class="text-center text-2xl mb-12 font-cormorant uppercase" data-aos="fade-up">Services</h2>
     <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 xl:gap-0 xl:flex-row items-top gap-y-12">
         <div class="mx-12" data-aos="fade-up" data-aos-delay="100">
-            <h4 class="font-bold text-lg text-center font-roxborough font-thin">Social media marketing</h6>
+            <h4 class="font-bold text-lg text-center font-roxborough font-thin">Social media marketing</h4>
             <p class="mt-8 text-justify" style="word-spacing:-1px;">Als social media marketeer met een passie voor yoga en zingeving begrijp ik de unieke behoeften van holistische ondernemers die zich richten op wellbeing. Door middel van consistente branding, community-building en het benutten van relevante trends, help ik ondernemers om hun impact te vergroten en een positieve invloed uit te oefenen op het leven van mensen. Met mijn expertise en strategische benadering kan ik je helpen jouw online aanwezigheid en merk te laten groeien.</p>
         </div>
         <div class="mx-12" data-aos="fade-up" data-aos-delay="150">
-            <h4 class="font-bold text-lg text-center font-roxborough font-thin">Content creation</h6>
+            <h4 class="font-bold text-lg text-center font-roxborough font-thin">Content creation</h4>
             <p class="mt-8 text-justify" style="word-spacing:-1px;">Door middel van content creatie kan ik helpen met het creëren van boeiende en waardevolle inhoud die de aandacht van de doelgroep trekt. Content creatie is belangrijk, omdat het je in staat stelt om je boodschap effectief over te brengen, je merkbekendheid te vergroten, verkeer te genereren, je merk zichtbaarder te maken en om waardevolle relaties op te bouwen met je publiek. Het is een essentieel onderdeel van een effectieve digitale marketingstrategie.</p>
         </div>
         <div class="mx-12" data-aos="fade-up" data-aos-delay="200">
-            <h4 class="font-bold text-lg text-center font-roxborough font-thin">Authentic branding</h6>
+            <h4 class="font-bold text-lg text-center font-roxborough font-thin">Authentic branding</h4>
             <p class="mt-8 text-justify" style="word-spacing:-1px;">Ik help holistische ondernemers een sterke en consistente merkidentiteit op te bouwen. Door middel van doelgerichte strategieën en creatieve aanpakken kan ik ondernemers helpen om zich te onderscheiden en een blijvende indruk achter te laten bij hun doelgroep. Een sterke branding vormt de essentie van wat jouw bedrijf vertegenwoordigt en hoe het wordt waargenomen door zowel bestaande klanten als potentiële klanten.</p>
         </div>
     </div>
