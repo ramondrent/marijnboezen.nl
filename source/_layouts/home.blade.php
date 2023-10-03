@@ -35,7 +35,7 @@
     </script>
 </head>
 <body class="bg-creme text-textGray relative">
-    <div class="relative overflow-hidden bg-auto bg-no-repeat bg-cover bg-center" style="background-image: url('https://res.cloudinary.com/drentmedia/image/upload/f_auto,q_auto/xenypzz4zm8wssh3hibe')" data-aos="zoom-out" data-aos-easing="ease-out-cubic" data-aos-duration="1000">
+    <div class="relative overflow-hidden bg-auto bg-no-repeat bg-cover bg-center" style="background-image: url('/assets/img/home.jpg')" data-aos="zoom-out" data-aos-easing="ease-out-cubic" data-aos-duration="1000">
         <nav class="flex flex-col max-w-7xl mx-auto items-center justify-between px-6 py-4 relative text-white">
             
             <div class="flex space-x-8 md:space-x-24 text-md font-roxborough uppercase py-6">
@@ -53,7 +53,7 @@
         
         <div class="w-full h-screen overflow-hidden content-center mx-auto">
             <h1 class="text-6xl md:text-[130px] text-[#e4e3e1] font-afrah font-thin tracking-widest text-center uppercase pt-64" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">Marijn Boezen</h1>
-            <h2 class="text-center text-[#e4e3e1] uppercase text-2xl mt-12 max-w-4xl font-thin mx-auto" data-aos="fade-up" data-aos-delay="250" data-aos-duration="1000">Specialized in minimalistic authentic content creation & branding for holistic entrepreneurs</h2>
+            <h2 class="text-center text-[#e4e3e1] uppercase text-2xl mt-12 max-w-4xl px-6 font-thin mx-auto" data-aos="fade-up" data-aos-delay="250" data-aos-duration="1000">Specialized in minimalistic authentic content creation & branding for holistic entrepreneurs</h2>
         </div>
     </div>
     

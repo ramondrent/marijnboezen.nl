@@ -22,7 +22,7 @@ page: 'About'
             </a>
         </div>
         <div class="flex-1 p-8 md:p-16">
-            <img src="https://res.cloudinary.com/drentmedia/image/upload/f_auto,q_auto/cvpwsyw4ij0b17ar0j74" alt="Marijn Boezen" sizes="sm:100vw md:50vw lg:400px" format="webp" loading="lazy" class="w-full" data-aos="fade-up" data-aos-delay="250" />
+            <img src="/assets/img/marijn-about.jpg" alt="Marijn Boezen" sizes="sm:100vw md:50vw lg:400px" format="webp" loading="lazy" class="w-full" data-aos="fade-up" data-aos-delay="250" />
         </div>
     </div>
 
