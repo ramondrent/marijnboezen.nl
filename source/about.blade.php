@@ -22,7 +22,7 @@ page: 'About'
             </a>
         </div>
         <div class="flex-1 p-8 md:p-16">
-            <img src="/assets/img/marijn-about.jpg" alt="Marijn Boezen" sizes="sm:100vw md:50vw lg:400px" format="webp" loading="lazy" class="w-full" data-aos="fade-up" data-aos-delay="250" />
+            <img src="/assets/img/marijn-about-2.jpg" alt="Marijn Boezen" sizes="sm:100vw md:50vw lg:400px" format="webp" loading="lazy" class="w-full" data-aos="fade-up" data-aos-delay="250" />
         </div>
     </div>
 
