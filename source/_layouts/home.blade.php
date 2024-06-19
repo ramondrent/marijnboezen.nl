@@ -52,7 +52,7 @@
         </nav>
         
         <div class="w-full h-screen overflow-hidden content-center mx-auto">
-            <h1 class="text-6xl md:text-[130px] text-[#e4e3e1] font-afrah font-thin tracking-widest text-center uppercase pt-64" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">Marijn Boezen</h1>
+            <h1 class="text-6xl md:text-[130px] text-[#e4e3e1] font-afrah font-thin tracking-widest text-center uppercase" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">Marijn Boezen</h1>
             <h2 class="text-center text-[#e4e3e1] uppercase text-2xl mt-12 max-w-4xl px-6 font-thin mx-auto" data-aos="fade-up" data-aos-delay="250" data-aos-duration="1000">Specialized in minimalistic authentic content creation & branding for holistic entrepreneurs</h2>
         </div>
     </div>

@@ -41,7 +41,7 @@
         </nav>
         
         <div class="w-full h-[600px] overflow-hidden content-center">
-            <h1 class="text-center text-white font-cormorant text-4xl mt-24" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">'Branding with a holistic approach'</h1>
+            <h1 class="text-center text-white font-cormorant text-4xl -mt-40" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">'Branding with a holistic approach'</h1>
         </div>
     </div>  
     
