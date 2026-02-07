@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marijnboezen.nl/sitemap-index.xml

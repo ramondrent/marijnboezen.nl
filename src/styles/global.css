@@ -1,0 +1,95 @@
+@import 'aos/dist/aos.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+	font-family: "Afrah";
+	src: url("/assets/fonts/Afrah-Regular.woff") format("woff");
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Cormorant";
+	src: url("/assets/fonts/cormorantsc-light.woff2") format("woff2");
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Roxborough CF Light";
+	src: url("/assets/fonts/roxborough-cf-light.woff2") format("woff2");
+	font-display: swap;
+}
+
+body {
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Custom AOS distance */
+
+@media screen {
+	html:not(.no-js) [data-aos=fade-up] {
+		transform: translate3d(0, 10px, 0);
+	}
+
+	html:not(.no-js) [data-aos=fade-down] {
+		transform: translate3d(0, -10px, 0);
+	}
+
+	html:not(.no-js) [data-aos=fade-right] {
+		transform: translate3d(-10px, 0, 0);
+	}
+
+	html:not(.no-js) [data-aos=fade-left] {
+		transform: translate3d(10px, 0, 0);
+	}
+
+	html:not(.no-js) [data-aos=fade-up-right] {
+		transform: translate3d(-10px, 10px, 0);
+	}
+
+	html:not(.no-js) [data-aos=fade-up-left] {
+		transform: translate3d(10px, 10px, 0);
+	}
+
+	html:not(.no-js) [data-aos=fade-down-right] {
+		transform: translate3d(-10px, -10px, 0);
+	}
+
+	html:not(.no-js) [data-aos=fade-down-left] {
+		transform: translate3d(10px, -10px, 0);
+	}
+
+	html:not(.no-js) [data-aos=zoom-in-up] {
+		transform: translate3d(0, 10px, 0) scale(.6);
+	}
+
+	html:not(.no-js) [data-aos=zoom-in-down] {
+		transform: translate3d(0, -10px, 0) scale(.6);
+	}
+
+	html:not(.no-js) [data-aos=zoom-in-right] {
+		transform: translate3d(-10px, 0, 0) scale(.6);
+	}
+
+	html:not(.no-js) [data-aos=zoom-in-left] {
+		transform: translate3d(10px, 0, 0) scale(.6);
+	}
+
+	html:not(.no-js) [data-aos=zoom-out-up] {
+		transform: translate3d(0, 10px, 0) scale(1.2);
+	}
+
+	html:not(.no-js) [data-aos=zoom-out-down] {
+		transform: translate3d(0, -10px, 0) scale(1.2);
+	}
+
+	html:not(.no-js) [data-aos=zoom-out-right] {
+		transform: translate3d(-10px, 0, 0) scale(1.2);
+	}
+
+	html:not(.no-js) [data-aos=zoom-out-left] {
+		transform: translate3d(10px, 0, 0) scale(1.2);
+	}
+}

@@ -1,0 +1,19 @@
+---
+interface Props {
+  headingTag?: 'h6' | 'p';
+}
+
+const { headingTag = 'h6' } = Astro.props;
+const HeadingTag = headingTag;
+---
+
+<footer class="mx-auto py-12 bg-lightCreme">
+    <div class="flex justify-center text-center">
+        <div>
+            <HeadingTag class="font-cormorant uppercase text-xl">Let's Connect</HeadingTag>
+            <p class="font-roxborough mt-2 text-xs">marijnboezen@gmail.com</p>
+            <a class="font-roxborough text-xs" href="https://instagram.com/marijnboezen" target="_blank">Instagram</a>
+            <p class="font-roxborough mt-6 text-xs">© Marijn Boezen, {new Date().getFullYear()}</p>
+        </div>
+    </div>
+</footer>

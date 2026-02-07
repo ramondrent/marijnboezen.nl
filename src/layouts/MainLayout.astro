@@ -1,0 +1,43 @@
+---
+import '../styles/global.css';
+import Head from '../components/Head.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalUrl?: string;
+}
+
+const { title, description, canonicalUrl } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <Head title={title} description={description} canonicalUrl={canonicalUrl} />
+    <slot name="head" />
+</head>
+<body class="bg-creme text-textGray relative">
+    <nav class="flex flex-col max-w-7xl mx-auto items-center justify-between px-6 py-24">
+        <a href="/">
+            <h1 class="text-4xl md:text-5xl font-cormorant uppercase">Marijn Boezen</h1>
+        </a>
+
+        <div class="flex space-x-8 md:space-x-24 text-md font-roxborough uppercase py-12">
+            <a href="/services" class="hover:underline">Services</a>
+            <a href="/about" class="hover:underline">About</a>
+            <a href="/contact" class="hover:underline">Contact</a>
+        </div>
+    </nav>
+
+    <slot />
+
+    <Footer headingTag="h6" />
+
+    <script>
+        import AOS from 'aos';
+        AOS.init({ once: true, duration: 500, easing: 'ease-out-cubic' });
+    </script>
+</body>
+</html>
