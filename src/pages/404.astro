@@ -1,13 +1,24 @@
 ---
-import MainLayout from '../layouts/MainLayout.astro';
+import '../styles/global.css';
+import Head from '../components/Head.astro';
 ---
 
-<MainLayout title="Pagina niet gevonden - Marijn Boezen" description="De pagina die je zoekt bestaat niet.">
-    <section class="mx-auto max-w-4xl text-center py-24 px-6">
-        <h1 class="text-4xl font-cormorant uppercase mb-8">Pagina niet gevonden</h1>
-        <p class="mb-8">De pagina die je zoekt bestaat helaas niet.</p>
-        <a href="/" class="bg-gray-800 hover:bg-gray-900 text-white py-1 px-4 font-cormorant">
-            Terug naar home
-        </a>
-    </section>
-</MainLayout>
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <Head
+        title="Marijn Boezen — Under construction"
+        description="De website van Marijn Boezen wordt vernieuwd."
+        canonicalUrl="https://marijnboezen.nl/"
+    >
+        <meta name="robots" content="noindex, nofollow">
+    </Head>
+</head>
+<body class="bg-creme text-textGray min-h-screen flex flex-col items-center justify-center px-6 text-center">
+    <p class="font-cormorant uppercase tracking-[0.35em] text-xl md:text-2xl">Under construction</p>
+    <div class="h-14 w-px bg-textGray my-10" aria-hidden="true"></div>
+    <h1 class="font-afrah font-thin tracking-widest uppercase text-4xl md:text-6xl">Marijn Boezen</h1>
+    <p class="font-roxborough mt-6 max-w-md">Deze website wordt vernieuwd.</p>
+    <a href="/" class="mt-10 font-roxborough text-sm underline">Naar de homepage</a>
+</body>
+</html>

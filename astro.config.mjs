@@ -4,10 +4,16 @@ import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://marijnboezen.nl',
+  redirects: {
+    '/about': '/',
+    '/services': '/',
+    '/contact': '/',
+    '/success': '/',
+  },
   integrations: [
     tailwind(),
     sitemap({
-      filter: (page) => !page.includes('/success'),
+      filter: (page) => page === 'https://marijnboezen.nl/' || page === 'https://marijnboezen.nl',
     }),
   ],
 });
